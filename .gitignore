@@ -1,0 +1,15 @@
+# File dataset & arsip besar (diunggah lewat GitHub Releases)
+ham10000_thumbs.zip
+database_mobilenet.pkl
+images/
+
+# Skrip bantu lokal (opsional, hapus baris ini jika ingin ikut di-upload)
+make_favicon.py
+
+# Rahasia lokal Streamlit & environment Python
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
