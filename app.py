@@ -66,7 +66,7 @@ PROJECT_AUTHORS = [
     {"nama": "Agus Eko Minarno", "peran": "Dosen Pembimbing"},
 ]
 INSTITUTION = "Teknik Informatika, Universitas Muhammadiyah Malang"
-CODE_OCEAN_URL = "https://codeocean.com/capsule/3529773"
+CODE_OCEAN_URL = "https://codeocean.com/capsule/2262720/tree/v1"
 GITHUB_REPO_URL = "https://github.com/Akhmadani/cbir-lesi-kulit"
 
 
